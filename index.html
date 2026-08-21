@@ -1514,7 +1514,49 @@
       margin-top: 10px;
     }
 
-    /* Responsive Queries */
+    /* ======================================================================
+       RESPONSIVE DESIGN — COMPREHENSIVE MULTI-BREAKPOINT SYSTEM
+       ====================================================================== */
+
+    /* ------- BREAKPOINT 1: Large Tablet / Small Desktop (≤1100px) ------- */
+    @media (max-width: 1100px) {
+      .sticky-nav {
+        max-width: 960px;
+        padding: 8px 16px;
+        gap: 12px;
+      }
+      .nav-links {
+        gap: 14px;
+      }
+      .nav-link {
+        font-size: 0.95rem;
+      }
+      .nav-resume-btn,
+      .nav-cta-btn {
+        font-size: 0.95rem;
+        padding: 5px 14px;
+        height: 36px;
+      }
+      .portfolio-container {
+        max-width: 960px;
+        padding: 28px 20px 80px;
+      }
+      .section-card {
+        padding: 64px 48px;
+      }
+      .hero-container {
+        gap: 32px;
+      }
+      .about-grid {
+        grid-template-columns: 280px 1fr;
+        gap: 40px;
+      }
+      .project-case-grid {
+        gap: 40px;
+      }
+    }
+
+    /* ------- BREAKPOINT 2: Tablet (≤900px) ------- */
     @media (max-width: 900px) {
       .sticky-nav-wrapper {
         padding: 10px 12px 4px;
@@ -1526,31 +1568,636 @@
       .nav-links {
         display: none;
       }
+      .nav-brand-name {
+        display: none;
+      }
+      .nav-brand-logo {
+        font-size: 1.6rem;
+      }
       .portfolio-container {
         padding: 24px 16px 80px;
         gap: 40px;
       }
       .section-card {
-        padding: 48px 24px;
+        padding: 48px 28px;
+        border-radius: 26px;
       }
       .hero-container,
       .about-grid,
       .project-case-grid,
       .contact-layout-grid {
         grid-template-columns: 1fr;
-        gap: 36px;
+        gap: 32px;
       }
       .hero-title-group {
         margin-top: 56px;
       }
       .hero-character-box {
         max-width: 260px;
+        order: -1;
+      }
+      .about-grid {
+        justify-items: center;
+      }
+      .profile-card {
+        max-width: 360px;
+        width: 100%;
+        transform: rotate(0deg);
       }
       .skills-unified-cluster {
         gap: 12px;
       }
+      .project-cards-island {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+      }
       .personal-grid-wrapper {
         grid-template-columns: 1fr;
+        gap: 20px;
+      }
+      .sticker-badge {
+        font-size: 1.15rem;
+        padding: 5px 14px;
+        top: 16px !important;
+        right: 20px !important;
+      }
+      .doodle-note {
+        font-size: 1.3rem;
+      }
+      /* Resume Section */
+      .resume-top-bar {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+      }
+      .resume-entry-card {
+        padding: 22px 20px;
+      }
+      .resume-entry-role {
+        font-size: 1.25rem;
+      }
+      .resume-entry-headline {
+        flex-direction: column;
+        gap: 10px;
+      }
+      /* Contact */
+      .contact-card-box {
+        padding: 28px 20px;
+      }
+      .contact-link-pill {
+        padding: 14px 18px;
+        font-size: 1.15rem;
+      }
+      .poster-giant-text {
+        font-size: clamp(2.6rem, 5vw, 4rem);
+      }
+      .giant-drawn-arrow {
+        height: 60px;
+      }
+      .feature-list li {
+        font-size: 1.1rem;
+      }
+      .feature-list strong {
+        font-size: 1.15rem;
+      }
+    }
+
+    /* ------- BREAKPOINT 3: Mobile (≤768px) ------- */
+    @media (max-width: 768px) {
+      .sticky-nav {
+        padding: 8px 14px;
+        gap: 8px;
+      }
+      .nav-resume-btn span {
+        display: none;
+      }
+      .nav-resume-btn {
+        padding: 6px 10px;
+        height: 34px;
+        min-width: 34px;
+        justify-content: center;
+      }
+      .nav-cta-btn {
+        font-size: 0.9rem;
+        padding: 5px 14px;
+        height: 34px;
+      }
+      .portfolio-container {
+        padding: 20px 12px 60px;
+        gap: 32px;
+      }
+      .section-card {
+        padding: 36px 20px;
+        border-radius: 22px;
+        scroll-margin-top: 80px;
+      }
+      .section-title {
+        font-size: clamp(1.8rem, 5vw, 2.6rem);
+      }
+      .section-subtitle {
+        font-size: 0.88rem;
+        letter-spacing: 0.06em;
+        margin-bottom: 18px;
+      }
+      .body-copy {
+        font-size: 1.05rem;
+        line-height: 1.65;
+      }
+      .big-name-title {
+        font-size: clamp(2.8rem, 10vw, 4.2rem);
+      }
+      .hero-tagline {
+        font-size: 1.1rem;
+        margin-top: 14px;
+      }
+      .hero-stats-strip {
+        gap: 8px;
+        margin-top: 18px;
+      }
+      .hero-stat-pill {
+        font-size: 0.9rem;
+        padding: 5px 12px;
+      }
+      .hero-stat-pill .stat-highlight {
+        font-size: 1.1rem;
+      }
+      .hero-character-box {
+        max-width: 220px;
+      }
+      .hero-title-group {
+        margin-top: 40px;
+      }
+      .about-grid {
+        gap: 24px;
+      }
+      .profile-card {
+        max-width: 320px;
+        padding: 22px 20px;
+      }
+      .edu-degree {
+        font-size: 1.25rem;
+      }
+      .edu-metric {
+        font-size: 1.1rem;
+      }
+      .edu-certs {
+        font-size: 0.85rem;
+      }
+      .tech-chip {
+        padding: 10px 18px;
+        font-size: 1.05rem;
+        gap: 10px;
+      }
+      .tech-chip-icon-box {
+        width: 28px;
+        height: 28px;
+      }
+      .dual-icon-box .mini-icon {
+        width: 24px;
+        height: 24px;
+      }
+      .project-case-grid {
+        gap: 24px;
+      }
+      .project-cards-island {
+        grid-template-columns: 1fr;
+        gap: 14px;
+      }
+      .sample-card {
+        padding: 10px;
+      }
+      .sample-card-tag {
+        font-size: 1.05rem;
+      }
+      .personal-card {
+        padding: 22px 20px;
+      }
+      .personal-title {
+        font-size: 1.5rem;
+      }
+      .personal-desc {
+        font-size: 1.05rem;
+      }
+      .project-action-link {
+        font-size: 1rem;
+        padding: 4px 12px;
+      }
+      .category-badge {
+        font-size: 0.75rem;
+        padding: 4px 12px;
+      }
+      .project-stat-highlight {
+        font-size: 1.2rem;
+      }
+      /* SaaS Demos */
+      .production-tools-label {
+        font-size: 1.15rem;
+      }
+      .production-tools-chips {
+        gap: 10px;
+      }
+      /* Resume */
+      .resume-block-title {
+        font-size: 1.3rem;
+      }
+      .resume-entry-card {
+        padding: 18px 16px;
+      }
+      .resume-entry-role {
+        font-size: 1.15rem;
+      }
+      .resume-entry-org {
+        font-size: 0.9rem;
+      }
+      .resume-entry-period {
+        font-size: 0.82rem;
+        padding: 3px 10px;
+      }
+      .resume-bullets li {
+        font-size: 0.95rem;
+        padding-left: 18px;
+      }
+      .resume-download-btn {
+        font-size: 1rem;
+        padding: 8px 18px;
+      }
+      .resume-meta-pill {
+        font-size: 0.85rem;
+      }
+      .resume-certs-row {
+        font-size: 0.85rem;
+        flex-direction: column;
+        gap: 6px;
+      }
+      /* Contact */
+      .contact-card-box {
+        padding: 22px 16px;
+        gap: 14px;
+      }
+      .contact-link-pill {
+        padding: 12px 16px;
+        font-size: 1rem;
+        gap: 12px;
+        border-radius: 14px;
+      }
+      .contact-pill-icon {
+        width: 34px;
+        height: 34px;
+        font-size: 0.85rem;
+      }
+      /* Sticker badges */
+      .sticker-badge {
+        font-size: 1rem;
+        padding: 4px 12px;
+      }
+      .doodle-badge-loop {
+        display: none;
+      }
+      /* Footer */
+      .footer-note {
+        font-size: 1.1rem;
+      }
+      /* Poster */
+      .poster-giant-text {
+        font-size: clamp(2rem, 6vw, 3rem);
+        margin-bottom: 18px;
+      }
+      .giant-drawn-arrow {
+        height: 50px;
+      }
+    }
+
+    /* ------- BREAKPOINT 4: Small Mobile (≤480px) ------- */
+    @media (max-width: 480px) {
+      .sticky-nav-wrapper {
+        padding: 8px 8px 4px;
+      }
+      .sticky-nav {
+        padding: 6px 10px;
+        border-radius: 16px;
+        gap: 6px;
+      }
+      .nav-brand-logo {
+        font-size: 1.35rem;
+      }
+      .nav-cta-btn {
+        font-size: 0.82rem;
+        padding: 4px 10px;
+        height: 32px;
+      }
+      .nav-cta-btn span {
+        display: none;
+      }
+      .nav-cta-btn::after {
+        content: "Chat ➔";
+        font-size: 0.82rem;
+      }
+      .nav-resume-btn {
+        height: 32px;
+        padding: 4px 8px;
+        min-width: 32px;
+      }
+      .portfolio-container {
+        padding: 16px 10px 48px;
+        gap: 24px;
+      }
+      .section-card {
+        padding: 28px 16px;
+        border-radius: 18px;
+        scroll-margin-top: 60px;
+      }
+      .section-title {
+        font-size: clamp(1.5rem, 6vw, 2rem);
+        margin-bottom: 6px;
+      }
+      .section-subtitle {
+        font-size: 0.78rem;
+        margin-bottom: 14px;
+      }
+      .body-copy {
+        font-size: 0.95rem;
+        line-height: 1.6;
+      }
+      .big-name-title {
+        font-size: clamp(2.2rem, 12vw, 3.2rem);
+        margin-bottom: 10px;
+      }
+      .hero-tagline {
+        font-size: 1rem;
+      }
+      .hero-stats-strip {
+        flex-direction: column;
+        gap: 6px;
+      }
+      .hero-stat-pill {
+        font-size: 0.85rem;
+        padding: 4px 10px;
+        width: 100%;
+        justify-content: center;
+      }
+      .hero-character-box {
+        max-width: 180px;
+      }
+      .hero-title-group {
+        margin-top: 24px;
+      }
+      .doodle-note {
+        font-size: 1.1rem;
+      }
+      .doodle-arrow-svg {
+        display: none;
+      }
+      /* About */
+      .profile-card {
+        max-width: 280px;
+        padding: 18px 16px;
+        border-radius: 18px;
+      }
+      .profile-name {
+        font-size: 1.35rem;
+      }
+      .profile-sub {
+        font-size: 1rem;
+      }
+      .edu-chip {
+        padding: 14px 14px;
+        gap: 6px;
+      }
+      .edu-degree {
+        font-size: 1.1rem;
+      }
+      .edu-sub {
+        font-size: 0.82rem;
+      }
+      .edu-metric {
+        font-size: 1rem;
+      }
+      .edu-certs {
+        font-size: 0.78rem;
+        gap: 4px;
+      }
+      /* Skills */
+      .tech-chip {
+        padding: 8px 14px;
+        font-size: 0.95rem;
+        gap: 8px;
+        border-radius: 14px;
+      }
+      .tech-chip-icon-box {
+        width: 24px;
+        height: 24px;
+        border-radius: 6px;
+        padding: 3px;
+      }
+      .dual-icon-box .mini-icon {
+        width: 22px;
+        height: 22px;
+        border-radius: 5px;
+        padding: 3px;
+      }
+      .dual-icon-box {
+        gap: 4px;
+      }
+      .tech-chip.text-only-chip {
+        padding: 10px 16px;
+      }
+      /* Project Work */
+      .project-header-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+      }
+      .project-links-cluster {
+        width: 100%;
+      }
+      .project-action-link {
+        font-size: 0.9rem;
+        padding: 4px 10px;
+      }
+      .feature-list li {
+        font-size: 0.95rem;
+        padding-left: 18px;
+      }
+      .feature-list strong {
+        font-size: 1rem;
+      }
+      .sample-card-tag {
+        font-size: 0.9rem;
+      }
+      /* Personal Projects */
+      .personal-card {
+        padding: 18px 16px;
+        gap: 14px;
+      }
+      .personal-title {
+        font-size: 1.3rem;
+      }
+      .personal-desc {
+        font-size: 0.95rem;
+      }
+      .personal-tag {
+        font-size: 0.68rem;
+      }
+      .personal-card-header {
+        flex-direction: column;
+        gap: 8px;
+      }
+      /* SaaS Demos */
+      .production-tools-label {
+        font-size: 1rem;
+      }
+      .production-tools-chips {
+        gap: 8px;
+      }
+      /* Resume */
+      .resume-sections-container {
+        gap: 24px;
+      }
+      .resume-block-title {
+        font-size: 1.1rem;
+      }
+      .resume-entry-card {
+        padding: 16px 14px;
+        border-radius: 16px;
+      }
+      .resume-entry-role {
+        font-size: 1.05rem;
+      }
+      .resume-entry-org {
+        font-size: 0.82rem;
+      }
+      .resume-bullets li {
+        font-size: 0.88rem;
+        line-height: 1.55;
+        padding-left: 16px;
+      }
+      .resume-download-btn {
+        font-size: 0.9rem;
+        padding: 7px 14px;
+      }
+      .resume-edu-meta {
+        flex-direction: column;
+        gap: 6px;
+      }
+      .resume-meta-pill {
+        font-size: 0.8rem;
+      }
+      /* Contact */
+      .contact-link-pill {
+        padding: 10px 12px;
+        font-size: 0.88rem;
+        gap: 10px;
+        border-radius: 12px;
+      }
+      .contact-pill-icon {
+        width: 30px;
+        height: 30px;
+        font-size: 0.75rem;
+        border-radius: 8px;
+      }
+      /* Sticker badges */
+      .sticker-badge {
+        font-size: 0.85rem;
+        padding: 3px 10px;
+        position: relative !important;
+        top: auto !important;
+        right: auto !important;
+        bottom: auto !important;
+        left: auto !important;
+        transform: rotate(-3deg);
+        margin-bottom: 12px;
+        align-self: flex-start;
+      }
+      /* Footer */
+      .footer-note {
+        font-size: 0.95rem;
+      }
+      .poster-giant-text {
+        font-size: clamp(1.6rem, 7vw, 2.4rem);
+      }
+    }
+
+    /* ------- BREAKPOINT 5: Tiny screens (≤360px) ------- */
+    @media (max-width: 360px) {
+      .section-card {
+        padding: 22px 12px;
+        border-radius: 16px;
+      }
+      .section-title {
+        font-size: 1.4rem;
+      }
+      .big-name-title {
+        font-size: 2rem;
+      }
+      .hero-character-box {
+        max-width: 150px;
+      }
+      .profile-card {
+        max-width: 260px;
+        padding: 14px 12px;
+      }
+      .tech-chip {
+        padding: 6px 10px;
+        font-size: 0.85rem;
+        gap: 6px;
+      }
+      .personal-card {
+        padding: 14px 12px;
+      }
+      .personal-title {
+        font-size: 1.15rem;
+      }
+      .resume-entry-card {
+        padding: 14px 12px;
+      }
+      .resume-entry-role {
+        font-size: 0.95rem;
+      }
+      .resume-bullets li {
+        font-size: 0.82rem;
+      }
+      .contact-link-pill {
+        font-size: 0.8rem;
+        padding: 8px 10px;
+      }
+    }
+
+    /* ------- Touch-Friendly: Remove hover-only effects on touch devices ------- */
+    @media (hover: none) {
+      .tech-chip {
+        cursor: default;
+      }
+      .browser-screen {
+        cursor: default;
+      }
+      .sample-card:hover {
+        transform: none;
+      }
+      .personal-card:hover {
+        transform: none;
+      }
+      .section-card:hover {
+        box-shadow: var(--shadow-navy-card);
+      }
+    }
+
+    /* ------- Landscape phone (max-height ≤500px and landscape) ------- */
+    @media (max-height: 500px) and (orientation: landscape) {
+      .section-card {
+        padding: 32px 24px;
+      }
+      .hero-container {
+        grid-template-columns: 1.2fr 0.8fr;
+        gap: 20px;
+      }
+      .hero-title-group {
+        margin-top: 16px;
+      }
+      .hero-character-box {
+        max-width: 180px;
+      }
+      .big-name-title {
+        font-size: 2.4rem;
       }
     }
   </style>
