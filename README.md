@@ -16,7 +16,7 @@ A modern, high-caliber editorial portfolio built with hand-drawn tactile aesthet
   - **Frame Scroll Preview**: Interactive vertical pan on hover & drag inside mockup screens.
 - **Assets & Documents**:
   - Structured screenshots for **Managed Investment Platform**, **Huntly**, **Velo**, and **Zentro**.
-  - Direct ATS-ready resume PDF download in `/Subash_Bhatta_CV/Subash_Bhatta_CV.pdf`.
+  - Direct ATS-ready resume PDF download in `/Subash_Bhatta_CV/Subash_Bhatta_CV_.pdf`.
 
 ---
 

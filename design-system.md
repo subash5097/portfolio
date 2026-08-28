@@ -22,9 +22,8 @@ A modern high-caliber developer portfolio tailored for **Subash Bhatta (Full-Sta
 * **User Traction Metric**: `"180+ Live Users"` / `"180+ active users"` consistently everywhere (Hero stat chip, About copy, Investment Platform badge, Selected Work card, Resume Experience bullets).
 * **Education Timeline**: `Aug 2025 – Present` (Lovely Professional University, B.Tech CSE). No graduation year stated.
 * **Verified Certifications**:
-  - **Cloud Computing** — Infosys Springboard
-  - **Full Stack Development** — Cursa
-  - **Artificial Intelligence & Machine Learning** — Cursa
+  - **Cloud Computing** — Infosys Springboard ([Google Drive Certificate](https://drive.google.com/file/d/1Kpzedk90ZWYVkOfvZZnuhDo3lyS-XKqN/view))
+  - **Full Stack Development** — Cursa ([Google Drive Certificate](https://drive.google.com/file/d/1duOiBl6qd0CS45lcuH98ylrbTRO3mwNf/view))
 * **Technical Skills (7 Honest Skills Matching Exactly Across Homepage & Resume)**:
   1. `Git & GitHub` (SVG)
   2. `React` (SVG)
@@ -41,7 +40,7 @@ A modern high-caliber developer portfolio tailored for **Subash Bhatta (Full-Sta
 * **Section Header**:
   - Title: `"RESUME"` (`.section-title` in Plus Jakarta Sans `800` uppercase).
   - Eyebrow: `"EDUCATION, SKILLS & EXPERIENCE"`.
-  - **ATS Download Button**: Direct `"Download PDF"` button linking to `Subash_Bhatta_CV/Subash_Bhatta_CV.pdf` (`download`, `target="_blank"`).
+  - **ATS Download Button**: Direct `"Download PDF"` button linking to `Subash_Bhatta_CV/Subash_Bhatta_CV_.pdf` (`download`, `target="_blank"`).
 * **Block Header Linework**: Clean yellow outline SVGs for Education, Technical Skills, and Experience (no generic emoji placeholders).
 * **Experience & Commercial Deliverables (Factual, Non-Inflated Bullets)**:
   - **Solo Full-Stack Developer — Managed Investment Platform** (*1-Month Sprint · Live*):
@@ -74,4 +73,4 @@ A modern high-caliber developer portfolio tailored for **Subash Bhatta (Full-Sta
 
 - **[index.html](file:///c:/Users/SUBASH/Desktop/creative/index.html)** — Live expansive scrollable portfolio with verified credentials, matching 7 skills, and softened factual bullets.
 - **[design-system.md](file:///c:/Users/SUBASH/Desktop/creative/design-system.md)** — Design tokens & system guide.
-- **[Subash_Bhatta_CV.pdf](file:///c:/Users/SUBASH/Desktop/creative/Subash_Bhatta_CV/Subash_Bhatta_CV.pdf)** — Official PDF resume file for ATS submissions.
+- **[Subash_Bhatta_CV_.pdf](file:///c:/Users/SUBASH/Desktop/creative/Subash_Bhatta_CV/Subash_Bhatta_CV_.pdf)** — Official PDF resume file for ATS submissions.

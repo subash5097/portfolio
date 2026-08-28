@@ -604,6 +604,46 @@
       text-transform: uppercase;
     }
 
+    .cert-link {
+      color: #1E3A8A;
+      text-decoration: underline;
+      text-decoration-color: rgba(30, 58, 138, 0.4);
+      text-underline-offset: 3px;
+      font-weight: 700;
+      transition: all 0.2s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+      cursor: pointer;
+    }
+
+    .cert-link:hover {
+      color: #2563EB;
+      text-decoration-color: #2563EB;
+      background-color: rgba(30, 58, 138, 0.06);
+      border-radius: 4px;
+    }
+
+    .cert-link-icon {
+      display: inline-block;
+      opacity: 0.65;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      vertical-align: middle;
+      flex-shrink: 0;
+    }
+
+    .cert-link:hover .cert-link-icon {
+      opacity: 1;
+      transform: translate(1px, -1px);
+    }
+
+    .cert-sep {
+      color: #64748B;
+      margin: 0 3px;
+      font-weight: 400;
+      user-select: none;
+    }
+
     /* ==========================================================================
        SECTION 3: REBUILT SKILLS SECTION (Unified List with Real Brand Logos)
        ========================================================================== */
@@ -2382,7 +2422,11 @@
             <div class="edu-metric">CGPA: <strong>7.7 / 10</strong></div>
             <div class="edu-certs">
               <span class="edu-certs-tag">Certifications</span>
-              <span>Cloud Computing (Infosys Springboard) · Full Stack (Cursa) · AI &amp; ML (Cursa)</span>
+              <span>
+                <a href="https://drive.google.com/file/d/1Kpzedk90ZWYVkOfvZZnuhDo3lyS-XKqN/view" target="_blank" rel="noopener noreferrer" class="cert-link" title="View Cloud Computing Certificate (Infosys Springboard)">Cloud Computing (Infosys Springboard)<svg class="cert-link-icon" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+                <span class="cert-sep">·</span>
+                <a href="https://drive.google.com/file/d/1duOiBl6qd0CS45lcuH98ylrbTRO3mwNf/view" target="_blank" rel="noopener noreferrer" class="cert-link" title="View Full Stack Development Certificate (Cursa)">Full Stack Development (Cursa)<svg class="cert-link-icon" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+              </span>
             </div>
           </div>
         </div>
@@ -2885,7 +2929,7 @@
         </div>
         
         <div class="resume-actions-group">
-          <a href="Subash_Bhatta_CV/Subash_Bhatta_CV.pdf" target="_blank" download class="resume-download-btn" title="Download Official PDF Resume for ATS">
+          <a href="Subash_Bhatta_CV/Subash_Bhatta_CV_.pdf" target="_blank" download="Subash_Bhatta_CV_.pdf" class="resume-download-btn" title="Download Official PDF Resume for ATS">
             <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
               <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
               <polyline points="7 10 12 15 17 10"/>
@@ -2924,7 +2968,11 @@
 
             <div class="resume-certs-row">
               <span class="edu-certs-tag">Certifications</span>
-              <span>Cloud Computing (Infosys Springboard) · Full Stack Development (Cursa) · Artificial Intelligence &amp; Machine Learning (Cursa)</span>
+              <span>
+                <a href="https://drive.google.com/file/d/1Kpzedk90ZWYVkOfvZZnuhDo3lyS-XKqN/view" target="_blank" rel="noopener noreferrer" class="cert-link" title="View Cloud Computing Certificate (Infosys Springboard)">Cloud Computing (Infosys Springboard)<svg class="cert-link-icon" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+                <span class="cert-sep">·</span>
+                <a href="https://drive.google.com/file/d/1duOiBl6qd0CS45lcuH98ylrbTRO3mwNf/view" target="_blank" rel="noopener noreferrer" class="cert-link" title="View Full Stack Development Certificate (Cursa)">Full Stack Development (Cursa)<svg class="cert-link-icon" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+              </span>
             </div>
           </div>
         </div>
