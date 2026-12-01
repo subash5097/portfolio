@@ -1,0 +1,23 @@
+# Subash Bhatta
+
+> Subash Bhatta is a Full-Stack Engineer and B.Tech Computer Science & Engineering student at Lovely Professional University (LPU), and an alumnus of S.P.L. Academy (Punarbas, Kanchanpur, Nepal). Official website: https://subashbhatta.me/
+
+## Identity & Official Profiles
+- Canonical Portfolio: https://subashbhatta.me/
+- YouTube: https://www.youtube.com/@Subashbhatt.a
+- LinkedIn: https://linkedin.com/in/subash-bhatta
+- GitHub: https://github.com/bhattasubash
+- npm: https://www.npmjs.com/package/@bhattasubash/devkit
+- Contact Email: bhattasubash970@gmail.com
+
+## Education & Certifications
+- B.Tech Computer Science & Engineering, Lovely Professional University (Punjab, India) — Aug 2025 to Present (CGPA: 7.7 / 10)
+- Schooling, S.P.L. Academy (Punarbas, Kanchanpur, Nepal)
+- Certifications: Cloud Computing (Infosys Springboard), Full Stack Development (Cursa)
+
+## Selected Client & Open-Source Projects
+- [@bhattasubash/devkit](https://subashbhatta.me/projects/devkit): Zero-dependency deterministic agent skills toolkit and CLI (security-audit, web-best-practices, anti-slop-design, seo-audit)
+- [Managed Investment Platform](https://subashbhatta.me/projects/managed-investment-platform): Multi-tier web, Android (Expo), and admin platform live with 180+ users (NestJS, Prisma, PostgreSQL, Next.js)
+- [Huntly](https://subashbhatta.me/projects/huntly): Automated Reddit lead-generation and social listening tool
+- [Velo](https://subashbhatta.me/projects/velo): Offline-first PWA study companion using IndexedDB and service workers
+- [Zentro](https://subashbhatta.me/projects/zentro): Idea-to-MVP 14-day scoping and roadmap platform

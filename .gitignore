@@ -3,6 +3,15 @@ scratch_*.py
 *.pyc
 __pycache__/
 
+# Secrets & certificates
+.env
+.env.*
+*.pem
+*.key
+
+# Devkit audit output
+.devkit/
+
 # OS files
 .DS_Store
 Thumbs.db
